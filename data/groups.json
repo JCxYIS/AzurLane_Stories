@@ -3409,6 +3409,7 @@
       "CN": "港区时尚特刊：心动诊疗时间",
       "EN": "Port Fashion Collection: Heartful Remedies",
       "JP": "着せ替え特集：ナイトコール",
+      "KR": "모항 패션 컬렉션: 설레는 진료 시간",
       "TW": "港區時尚特刊：心動診療時間"
     },
     "type": 2,
@@ -3419,7 +3420,8 @@
     "titles": {
       "CN": "真理学院的转校生",
       "EN": "The Transfer Student of Veritas Academy",
-      "JP": "真理学園の転校生"
+      "JP": "真理学園の転校生",
+      "TW": "真理學院的轉學生"
     },
     "type": 2,
     "subtype": 2,
@@ -3429,7 +3431,8 @@
     "titles": {
       "CN": "港区时尚特刊：美丽水世界",
       "EN": "Port Fashion Collection: Autumnal Waterworld",
-      "JP": "着せ替え特集：秋の水世界"
+      "JP": "着せ替え特集：秋の水世界",
+      "TW": "港區時尚特刊：美麗水世界"
     },
     "type": 2,
     "subtype": 3,
@@ -4940,7 +4943,8 @@
   "629": {
     "titles": {
       "CN": "照护者的休息日",
-      "EN": "Caring for the Caretaker"
+      "EN": "Caring for the Caretaker",
+      "JP": "世話焼きの非番日"
     },
     "type": 3,
     "subtype": 0,
