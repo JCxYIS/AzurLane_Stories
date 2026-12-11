@@ -3421,6 +3421,7 @@
       "CN": "真理学院的转校生",
       "EN": "The Transfer Student of Veritas Academy",
       "JP": "真理学園の転校生",
+      "KR": "진리 학원의 전학생",
       "TW": "真理學院的轉學生"
     },
     "type": 2,
@@ -3432,11 +3433,22 @@
       "CN": "港区时尚特刊：美丽水世界",
       "EN": "Port Fashion Collection: Autumnal Waterworld",
       "JP": "着せ替え特集：秋の水世界",
+      "KR": "모항 패션 컬렉션: 예쁜 물 세계",
       "TW": "港區時尚特刊：美麗水世界"
     },
     "type": 2,
     "subtype": 3,
     "icon": "memory_gangqushishangtekan"
+  },
+  "387": {
+    "titles": {
+      "CN": "匣中序幕",
+      "EN": "Prelude of the Entombed",
+      "JP": "匣の中の序幕"
+    },
+    "type": 2,
+    "subtype": 1,
+    "icon": "memory_qiwuyutianyuanzhishang2"
   },
   "501": {
     "titles": {
@@ -4944,7 +4956,8 @@
     "titles": {
       "CN": "照护者的休息日",
       "EN": "Caring for the Caretaker",
-      "JP": "世話焼きの非番日"
+      "JP": "世話焼きの非番日",
+      "TW": "照顧者的休息日"
     },
     "type": 3,
     "subtype": 0,
