@@ -3450,6 +3450,26 @@
     "subtype": 1,
     "icon": "memory_qiwuyutianyuanzhishang2"
   },
+  "388": {
+    "titles": {
+      "CN": "致我的主角",
+      "EN": "To You, My Hero",
+      "JP": "私の主人公へ"
+    },
+    "type": 2,
+    "subtype": 1,
+    "icon": "memory_zhiwodezhujue1"
+  },
+  "389": {
+    "titles": {
+      "CN": "今天请坠入这场浪漫",
+      "EN": "Tonight, Let Us Fall Into Romance",
+      "JP": "今日はロマンに酔いしれて"
+    },
+    "type": 2,
+    "subtype": 2,
+    "icon": "memory_jintianqingzhuiruzhechanglangman1"
+  },
   "501": {
     "titles": {
       "CN": "明石的委托",
