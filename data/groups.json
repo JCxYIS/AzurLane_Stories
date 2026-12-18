@@ -3444,7 +3444,8 @@
     "titles": {
       "CN": "匣中序幕",
       "EN": "Prelude of the Entombed",
-      "JP": "匣の中の序幕"
+      "JP": "匣の中の序幕",
+      "TW": "匣中序幕"
     },
     "type": 2,
     "subtype": 1,
@@ -4966,7 +4967,8 @@
       "CN": "此刻即永恒",
       "EN": "The Eternal Now",
       "JP": "今、即ち永遠なり",
-      "KR": "지금이 곧 영원이 되리"
+      "KR": "지금이 곧 영원이 되리",
+      "TW": "此刻即永恆"
     },
     "type": 3,
     "subtype": 0,
