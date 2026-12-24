@@ -3445,6 +3445,7 @@
       "CN": "匣中序幕",
       "EN": "Prelude of the Entombed",
       "JP": "匣の中の序幕",
+      "KR": "상자 속의 서막",
       "TW": "匣中序幕"
     },
     "type": 2,
@@ -3455,7 +3456,8 @@
     "titles": {
       "CN": "致我的主角",
       "EN": "To You, My Hero",
-      "JP": "私の主人公へ"
+      "JP": "私の主人公へ",
+      "TW": "致我的主角"
     },
     "type": 2,
     "subtype": 1,
@@ -3465,7 +3467,8 @@
     "titles": {
       "CN": "今天请坠入这场浪漫",
       "EN": "Tonight, Let Us Fall Into Romance",
-      "JP": "今日はロマンに酔いしれて"
+      "JP": "今日はロマンに酔いしれて",
+      "TW": "今天請墜入這場浪漫"
     },
     "type": 2,
     "subtype": 2,
